@@ -17,7 +17,7 @@ class Student {
     }
 }
 
-public class ConstructorExample {
+public class constructor {
     public static void main(String[] args) {
         // Creating object using constructor
         Student s1 = new Student("Alice", 20);
